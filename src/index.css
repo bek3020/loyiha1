@@ -1,0 +1,299 @@
+@import url(https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --text-color: #000000;
+  --font-family: "Roboto", sans-serif;
+}
+.container {
+  max-width: 1150px;
+  width: 100%;
+  padding: 0;
+  margin: 0 auto;
+}
+.header {
+  padding: 27px 0;
+}
+
+.wrap_panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav_list {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.nav_list a {
+  text-decoration: none;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 16.2px;
+  letter-spacing: 0%;
+  color: var(--text-color);
+  transition: all 0.2s linear;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  padding-bottom: 4px;
+}
+.nav_list a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background: #111;
+  transition: width 0.25s ease;
+}
+
+.nav_list a:hover::after {
+  width: 100%;
+}
+
+.header_btn {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 10px 26px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1.5px solid var(--text-color);
+}
+
+.login_btn {
+  background-color: #fff;
+  color: var(--text-color);
+}
+.login_btn:hover {
+  background-color: var(--text-color);
+  color: #fff;
+}
+
+.expert_btn {
+  background-color: var(--text-color);
+  color: #fff;
+}
+.expert_btn:hover {
+  background-color: inherit;
+  color: var(--text-color);
+}
+.hero {
+  margin-bottom: 75px;
+}
+.text-content {
+  width: 45%;
+  padding-top: 50px;
+}
+
+.main-title {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 77px;
+  line-height: 82.8px;
+  letter-spacing: 0%;
+  margin-bottom: 27px;
+  color: #000;
+}
+.hero_wrap {
+  display: flex;
+  align-items: center;
+}
+.description {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30.6px;
+  letter-spacing: 0%;
+  margin-bottom: 80px;
+  color: #333;
+}
+
+.switching-info {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  margin-bottom: 27px;
+  color: #000;
+}
+
+.talk-to-us-btn {
+  background-color: #000;
+  color: #fff;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.talk-to-us-btn:hover {
+  background-color: #333;
+}
+
+.illustration-content {
+  width: 55%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.illustration-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.laptop-graphic-placeholder {
+  width: 100%;
+  padding-bottom: 70%;
+  background-image: url(assets/img/hero.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.stat-section {
+  padding: 80px 20px;
+  background-color: #f7f7f7;
+}
+
+.stat-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 50px;
+}
+
+.percentage-block {
+  width: 40%;
+  position: relative;
+  text-align: right;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* Raqam matn emas, rasm bo'lgani uchun, .percentage-number o'rniga IMGga uslub beramiz */
+.percentage-block img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  position: relative;
+  z-index: 2;
+  /* Agar rasmni aniq o'lchamda ko'rsatish kerak bo'lsa: */
+  max-width: 350px;
+}
+
+/* Nurlanish/chiziqlar effektini yaratuvchi blokni to'g'rilash */
+.percentage-block::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  /* Elementni to'g'ri markazga joylashtirish uchun: */
+  transform: translate(-50%, -50%);
+  /* Effekt o'lchamini rasmga moslab: */
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  z-index: 1;
+  /* Radial gradient yordamida chiziqli nurlanish effektini yaratish uchun: */
+  background: radial-gradient(
+    circle at center,
+    transparent 65%,
+    #e8e6ed 65%,
+    /* Nurning rangi */ transparent 67%
+  );
+  background-repeat: repeat;
+}
+
+.text-block {
+  width: 60%;
+  text-align: left;
+}
+
+.stat-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #000;
+  margin-bottom: 20px;
+  font-family: sans-serif;
+}
+
+.stat-description {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+  max-width: 500px;
+}
+
+.stat-link {
+  color: #000;
+  font-weight: 600;
+  text-decoration: underline;
+}
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .text-content,
+  .illustration-content {
+    width: 100%;
+  }
+
+  .main-title {
+    font-size: 3rem;
+  }
+
+  .illustration-content {
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .stat-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .percentage-block,
+  .text-block {
+    width: 100%;
+    text-align: center;
+    padding-right: 0;
+  }
+
+  .percentage-number {
+    font-size: 6rem;
+  }
+
+  .stat-title {
+    font-size: 2rem;
+  }
+
+  .percentage-block::before {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+  }
+}

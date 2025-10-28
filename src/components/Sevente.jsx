@@ -1,5 +1,5 @@
 import React from 'react'
-import Sevente_img from '../assets/img/70%.png'
+import Sevente_img from '../assets/img/sevente_img.png'
 const Sevente = () => {
   return (
       <div>

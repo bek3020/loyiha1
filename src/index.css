@@ -186,36 +186,30 @@
   align-items: center;
 }
 
-/* Raqam matn emas, rasm bo'lgani uchun, .percentage-number o'rniga IMGga uslub beramiz */
 .percentage-block img {
   max-width: 100%;
   height: auto;
   display: block;
   position: relative;
   z-index: 2;
-  /* Agar rasmni aniq o'lchamda ko'rsatish kerak bo'lsa: */
   max-width: 350px;
 }
 
-/* Nurlanish/chiziqlar effektini yaratuvchi blokni to'g'rilash */
 .percentage-block::before {
   content: "";
   position: absolute;
   top: 50%;
   left: 50%;
-  /* Elementni to'g'ri markazga joylashtirish uchun: */
   transform: translate(-50%, -50%);
-  /* Effekt o'lchamini rasmga moslab: */
   width: 350px;
   height: 350px;
   border-radius: 50%;
   z-index: 1;
-  /* Radial gradient yordamida chiziqli nurlanish effektini yaratish uchun: */
   background: radial-gradient(
     circle at center,
     transparent 65%,
     #e8e6ed 65%,
-    /* Nurning rangi */ transparent 67%
+    transparent 67%
   );
   background-repeat: repeat;
 }
@@ -245,6 +239,124 @@
   color: #000;
   font-weight: 600;
   text-decoration: underline;
+}
+
+.swich_wrop {
+  padding: 20px;
+}
+.titles {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 58px;
+  color: var(--text-color);
+  line-height: 57.6px;
+  letter-spacing: 0%;
+  margin-bottom: 20px;
+}
+.box_wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 55px;
+}
+.box {
+  width: 308px;
+  height: 333px;
+  padding: 10px;
+  transition: all 0.3s linear;
+  border-radius: 10px;
+}
+.box:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+.box_title {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: 0%;
+}
+.box_subtext {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+.discover-btn {
+  background-color: #f7b3b6;
+  color: #000;
+  border: none;
+  padding: 10px 28px;
+  font-weight: 600;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.discover-btn:hover {
+  background-color: #f4979c;
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.swich_wrap {
+  padding: 55px;
+  background-color: #fdeced;
+}
+
+.company-logos-section {
+  padding: 80px 20px;
+  background-color: #fff;
+}
+
+.logos-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 50px;
+}
+
+.logos-text {
+  width: 25%;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #333;
+  padding-top: 10px;
+}
+
+.logos-grid {
+  width: 75%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  align-items: center;
+  justify-items: center;
+}
+
+.logo-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+}
+
+.logo-item img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.8;
+  transition: filter 0.3s, opacity 0.3s;
+}
+
+.logo-item img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
 }
 @media (max-width: 992px) {
   .container {
@@ -295,5 +407,20 @@
     transform: translate(-50%, -50%);
     width: 200px;
     height: 200px;
+  }
+  .logos-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .logos-text {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .logos-grid {
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
